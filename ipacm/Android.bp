@@ -6,7 +6,7 @@ cc_binary {
     header_libs: ["device_kernel_headers"]+["qti_kernel_headers",
 	"libutils_headers", "libcutils_headers"],
 
-    cflags: ["-v"] + ["-DFEATURE_IPA_ANDROID"] + ["-DFEATURE_IPACM_RESTART"] + [
+    cflags: ["-DFEATURE_IPA_ANDROID"] + ["-DFEATURE_IPACM_RESTART"] + [
         "-DFEATURE_IPACM_HAL",
 	"-DDEBUG",
         "-Wall",
@@ -39,7 +39,6 @@ cc_binary {
     ],
 
     init_rc: ["src/ipacm.rc"],
-    clang: true,
     vendor: true,
 
     shared_libs: [
