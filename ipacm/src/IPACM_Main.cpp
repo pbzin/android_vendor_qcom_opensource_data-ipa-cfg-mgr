@@ -1112,7 +1112,7 @@ int main(int argc, char **argv)
 			return ret;
 		}
 		IPACMDBG_H("created command queue thread\n");
-		if(pthread_setname_np(cmd_queue_thread, "cmd queue process") != 0)
+		if(pthread_setname_np(cmd_queue_thread, "ipa cmd queue") != 0)
 		{
 			IPACMERR("unable to set thread name\n");
 		}
@@ -1142,7 +1142,7 @@ int main(int argc, char **argv)
 			return ret;
 		}
 		IPACMDBG_H("created config change monitor thread\n");
-		if(pthread_setname_np(monitor_thread, "config change monitor") != 0)
+		if(pthread_setname_np(monitor_thread, "ipa cfg monitor") != 0)
 		{
 			IPACMERR("unable to set thread name\n");
 		}
